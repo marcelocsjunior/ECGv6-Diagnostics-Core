@@ -10,7 +10,7 @@
       Monitor      : monitoramento prolongado com grafico, hipoteses e score
       CollectStatic: coleta estatica de informacoes (JSON)
 .NOTES
-    Versao: 5.2.0-unified-stable
+    Versao: 5.2.1-unified-stable
 #>
 
 [CmdletBinding()]
