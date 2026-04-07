@@ -1,0 +1,1 @@
+ECGv6 Diagnostics Core baseline 5.2.1
