@@ -120,7 +120,7 @@ C:\ECG\FieldKit\out\
 
 ---
 
-## 🛠️ Principais correções consolidadas (v5.2.0)
+## 🛠️ Principais correções consolidadas (v5.2.1)
 
 - ✅ Removida trilha assíncrona com `Start-Job/Stop-Job/Remove-Job` que reintroduzia falhas.
 - ✅ Checagem de administrador corrigida com `WindowsBuiltInRole.Administrator`.
