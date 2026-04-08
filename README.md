@@ -1,4 +1,4 @@
-# ECG Diagnostics Core
+# ECGv6 Diagnostics Core
 
 Ferramenta unificada para diagnóstico, correção e monitoramento do ambiente **ECGv6 / BDE** (Borland Database Engine) em estações Windows.
 
