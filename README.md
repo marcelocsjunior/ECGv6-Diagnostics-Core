@@ -1,4 +1,4 @@
-# ECG Diagnostics Core
+# ECGv6 Diagnostics Core
 
 Ferramenta unificada para diagnóstico, correção e monitoramento do ambiente **ECGv6 / BDE** (Borland Database Engine) em estações Windows.
 
@@ -73,11 +73,11 @@ Se o arquivo não existir, a ferramenta utiliza valores padrão internos.
 
 ## 📁 Estrutura de saída
 
-```
+```text
 C:\ECG\FieldKit\out\
   ├── <RunId>\
   │    ├── ECG_Report.html          # relatório principal
-  │    ├── ECG_Report.json          # dados estruturados
+  �"    ├── ECG_Report.json          # dados estruturados
   │    └── ECG_Fatal_Error.log      # (apenas em falha)
   ├── static\
   │    └── ECG_State_<HOST>_<timestamp>.json
@@ -86,7 +86,7 @@ C:\ECG\FieldKit\out\
 
 ---
 
-## 🖥️ Requisitos
+## 🖉️ Requisitos
 
 - **Windows PowerShell 5.1+** (Windows 10/11, Windows Server 2016+)
 - Para **Fix** e **Rollback**: execução como **Administrador**
@@ -102,7 +102,7 @@ C:\ECG\FieldKit\out\
 2. **Ajuste o `.ini`** com os caminhos do seu ambiente.
 3. **Execute o menu** (`ECG_Diagnostics_Hub.bat`):
    - Para correção (Fix) ou rollback → execute como **Administrador**.
-   - Para diagnóstico, monitoramento, comparação ou coleta estática → pode executar como usuário comum.
+   - Para diagnóstico, monitoramento, comparação ou coleta estática → code executar como usuário comum.
 4. **Escolha a opção desejada** no menu interativo.
 5. **Analise o relatório HTML** que será aberto automaticamente (exceto nos modos Rollback e CollectStatic).
 
@@ -120,22 +120,24 @@ C:\ECG\FieldKit\out\
 
 ---
 
-## 🛠️ Principais correções consolidadas (v5.2.0)
+## 🛠️ Principais correções consolidadas (v5.2.1)
 
 - ✅ Removida trilha assíncrona com `Start-Job/Stop-Job/Remove-Job` que reintroduzia falhas.
 - ✅ Checagem de administrador corrigida com `WindowsBuiltInRole.Administrator`.
 - ✅ Estatísticas numéricas reescritas com helpers próprios, evitando erro "Objeto de entrada não é numérico".
 - ✅ Logs fatais persistidos em `ECG_Fatal_Error.log` com informações de diagnóstico.
 - ✅ JSON e HTML gerados em UTF‑8 com BOM (compatível com Windows).
+- ✅ Core publicado no repositório com header � versão operacional alinhados em `v5.2.1`.
 
 ---
 
-## 🤝 Contribuição
+## 🤕 Contribuição
 
-Sugestões, relatos de problemas e melhorias são bem‑vindos. Abra uma *issue* ou envie um *pull request*.
+Sugestões, relatos de problemas e melhorias são bem‑vindos. Abra uma *issue*.
+ou envia um *pull request*.
 
 ---
 
-## 📄 Licença
+## 📄 \icença
 
 Este projeto é fornecido "como está", sem garantias. Use por sua conta e risco.
